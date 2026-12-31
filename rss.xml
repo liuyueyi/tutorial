@@ -6,8 +6,8 @@
     <link>https://liuyueyi.github.io/tutorial/</link>
     <description>一灰灰的全网知识站点</description>
     <language>zh-CN</language>
-    <pubDate>Fri, 13 Nov 2026 03:33:28 GMT</pubDate>
-    <lastBuildDate>Fri, 13 Nov 2026 03:33:28 GMT</lastBuildDate>
+    <pubDate>Thu, 31 Dec 2026 08:30:17 GMT</pubDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:30:17 GMT</lastBuildDate>
     <generator>vuepress-plugin-feed2</generator>
     <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
     <copyright>Copyright by 一灰灰blog</copyright>
@@ -16,6 +16,7 @@
       <url>https://liuyueyi.github.io/tutorial/logo.svg</url>
       <link>https://liuyueyi.github.io/tutorial/</link>
     </image>
+    <category>随笔</category>
     <category>Quick系列</category>
     <category>架构设计</category>
     <category>工具</category>
@@ -24,9 +25,178 @@
     <category>LLM</category>
     <category>Agent</category>
     <category>AI</category>
-    <category>Kotlin</category>
-    <category>SpringBoot</category>
-    <category>迭代</category>
+    <item>
+      <title>26年总结，个人能力被AI快速稀释和贬值的一年</title>
+      <link>https://liuyueyi.github.io/tutorial/blogs/01.26%E5%B9%B4%E6%80%BB%E7%BB%93%EF%BC%8C%E4%B8%AA%E4%BA%BA%E8%83%BD%E5%8A%9B%E8%A2%ABAI%E5%BF%AB%E9%80%9F%E7%A8%80%E9%87%8A%E5%92%8C%E8%B4%AC%E5%80%BC%E7%9A%84%E4%B8%80%E5%B9%B4.html</link>
+      <guid>https://liuyueyi.github.io/tutorial/blogs/01.26%E5%B9%B4%E6%80%BB%E7%BB%93%EF%BC%8C%E4%B8%AA%E4%BA%BA%E8%83%BD%E5%8A%9B%E8%A2%ABAI%E5%BF%AB%E9%80%9F%E7%A8%80%E9%87%8A%E5%92%8C%E8%B4%AC%E5%80%BC%E7%9A%84%E4%B8%80%E5%B9%B4.html</guid>
+      <source url="https://liuyueyi.github.io/tutorial/rss.xml">26年总结，个人能力被AI快速稀释和贬值的一年</source>
+      <description>26年总结，个人能力被AI快速稀释和贬值的一年 cv.jpg 作为一个非常不喜欢在社媒上做个人相关分享的人来说，今年的这篇总结还是想好好的写一下，会有一些关于个人在AI大棒的敲打下，晕头转向的做各种尝试的记录；也会有一些关于自身在AI冲击下的反思；总感这可能是我个人关于现在从事的这一行、关于个人的最后一篇纯手打内容了，希望可以整体梳理下，这一年的经历和想法。</description>
+      <category>随笔</category>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <content:encoded><![CDATA[<h1> 26年总结，个人能力被AI快速稀释和贬值的一年</h1>
+<figure><img src="https://cloudflare-imgbed-65s.pages.dev/file/1798626281134_cv.jpg" alt="cv.jpg" tabindex="0" loading="lazy"><figcaption>cv.jpg</figcaption></figure>
+<p>作为一个非常不喜欢在社媒上做个人相关分享的人来说，今年的这篇总结还是想好好的写一下，会有一些关于个人在AI大棒的敲打下，晕头转向的做各种尝试的记录；也会有一些关于自身在AI冲击下的反思；总感这可能是我个人关于现在从事的这一行、关于个人的最后一篇纯手打内容了，希望可以整体梳理下，这一年的经历和想法。</p>
+<blockquote>
+<p>本文下所有的内容，均只代表个人观点，很多地方应该有失偏颇，看看就好</p>
+</blockquote>
+<h2> 01、累，学习永远追不上更新</h2>
+<p>不知道是因为年龄大了，还是AI发展太快，亦或者两者都有，这一年第一个感觉就是：“累”</p>
+<p>翻翻以前的记录，从16年开始分享技术、学习经验，到今年十年了，今年虽然也输出了不少的文章，但大部分都是AI辅助产出，真正手打的好像没有几篇。</p>
+<p>怎么说呢，以前学到一个新的东西、踩到一个有趣的坑、或者设计了一个自认为有亮点的架构，会有很强分享欲望，即便没有什么人阅读、没什么人反馈交互，也会有足够的满足感。学习到的东西，无需别人的肯定，足以让自己感到充实，所以就很喜欢做一些有趣的探索、尝试一些新鲜的东西，项目上/工作中谁要是遇到了个什么问题、踩了坑我都比较会屁颠屁颠的跟上去凑个热闹。</p>
+<p>但是，好吧干啥都怕一个但是，今年，尤其是下半年，有一个明显的感触就是没有什么学习的动力了。</p>
+<p>学啥呢？</p>
+<p>去年还把MCP当做AI届的万能充，今年的SKILL直接一骑绝尘；年初的全民龙虾热，REA（逆向一切）又一举登上神坛；前脚还在说CLI才是AI的推荐范式，现在工作台成了大家电脑中的Agent终端；年初我还在画布中拉工作流建智能体，现在Harness已经成为主流...</p>
+<p>根本学不过来，这个还没整明白，另一个又冒出来了。回过头来看看，这一年，好些内容都学了个半成品，了解个大致后就丢在一旁了，学得没有更新快，实在是跟不动了。另一个原因就是一些个人的悲观判断，现在的这份工作，可能就是我在这一行的职业终点，年龄超标又不在超一线城市，半路转Agent也没什么竞争力，学了又无法直接在工作中实际体验，个人的自嗨终究无法长久。今天还没嚼碎的知识点，明天打开手机，发现它已经变成了旧闻。以前学一门框架，能安稳用上三五年；现在学一个概念，可能下个月它的最佳实践就换了一套说法。</p>
+<p>收藏越来越多，真正掌握的却越来越少。说实话，现在看这些东西，看的越多越慌，感觉已经跟不上节奏了，时间久了会有一种学习惰性和逃避心理：反正学了也很快过时，我这工作也用不到，还学个啥？</p>
+<h2> 02、个人能力的六个维度，正在一起贬值</h2>
+<p>怠惰式学习让我感觉到心累，但更令我不安的，可能是个人能力的贬值。</p>
+<p>高频使用 AI 之后，交付快了、响应高了，在AI的加持下，我好像什么都可以干；我好像变强了，但是我的能力又真的变弱了，个人价值和经验是在快速贬值，而且贬得很安静，安静到不深思都察觉不到</p>
+<figure><img src="https://cloudflare-imgbed-65s.pages.dev/file/1798616102179_image.png" alt="image.png" tabindex="0" loading="lazy"><figcaption>image.png</figcaption></figure>
+<p>这个循环最麻烦的地方，是每一圈都过得很舒服。AI 把答案递到手上，省下了思考和动手的力气，短时间内确实轻松了。可转上几圈之后，再想靠自己把一件事想透，反而变得越来越吃力。</p>
+<p>明显的一点感触就是，AI在工作的时候我在旁边等他输出后人工check，AI的额度耗完之后，我就停下，等他恢复之后再继续🤣</p>
+<h3> 深度思考被一点点外包</h3>
+<blockquote>
+<p>思考能力可以说是一个人能力的重要评判标准，为什么有些人干三年还是初级程序员，而有的人干三年就是高级程序员呢？ 一方面是经验的沉淀，另一方面则是个人工作习惯的建立、举一反三的能力体现，而这些并不是靠时间能自然而然堆积出来的，需要我们自己去思考、反思、总结。</p>
+</blockquote>
+<p>在高频使用AI之后，我个人的一个明显感触就是思考变少了，深度思考基本就没了。 AI问一下，结果直出，又快又全，往常需要三五天设计的技术方案，现在AI半小时搞定，自然而然的，不会再去刻意“为难”自己。</p>
+<p>以前手撸方案的时候，我会想很多。一个接口怎么设计，异常怎么兜底，数据量涨十倍会不会有问题，扩展性、可维护性、团队里其他人能不能hold住，边界的异常场景会有哪些，这些问题会自己在脑子里转上好几圈。方案写得不一定漂亮，但可以对方案上的每一块内容拍胸脯，在评审时，也可以自信的应对各种讨论交流。</p>
+<p>现在呢？想几个关键点，剩下的直接丢给 AI 补齐。它写得很快，结构也很完整，内容也很多，快速扫一遍，提几个没有注意到的问题，经过几轮对话修改，觉得大差不差，就可以确定确定。然后再换几个模型交叉评审一下，两边说得差不多，就可以拿出来评审，走走流程（我的AI产出内容，交给他的AI过一遍，拿他的AI建议再让我的AI改造一下🤣）</p>
+<p>当然我不是否认这种工作方式，也不认为这种行为不对，合理利用工具嘛，这不就是人类从猿人脱颖而出的关键嘛，没必要“闭关锁国”。我更想提出的一点是在这个过程中，对于有独立思考能力的个体而言，我会在这里学习到什么，收获什么长进吗? 就我自己而言，额外的收获其实很少，我只是完成了一份工作的交付。时间长了之后，会产生非常明显的依赖心理，不管是啥，先让AI过一轮再说。</p>
+<p>这世界上，啥都是不用则废，用少会钝，脑子当然也一样。回头想一想这一年，我已经很久很久没有因为一个设计或者异常缺陷，一个人坐在那里反复琢磨到深夜了。那些本该成为个人能力装饰的内容，现在被 AI 接管了。</p>
+<p>失去的不是某个具体答案，而是推演的过程。方案可以一键生成，可判断力恰恰是在一次次推演、一次次否定自己的过程中长出来的。唯一庆幸的是我不是刚开始工作没有什么沉淀的小年轻，还可以凭借这十来年的经验混一混；</p>
+<h3> 学习能力下降</h3>
+<p>正如前面说到的，跟不上技术的发展，学习得很累，直接的体现就是对技术的热情，指数下降。</p>
+<p>以前还挺喜欢写代码的，现在则基本上不再手写，且AI生成的代码也不怎么看，只要功能满足预期就行了，至于写得咋样，怎么实现的，AI知道就行，我知不知道无所谓。</p>
+<p>个人技术这条线，可以说是被按下了暂停键，停在那里，不上不下。</p>
+<p>在没有找到自己感兴趣的点时，大一统的学习其实是一个反人类天性的事情，不然也不至于学生时代的成绩属于正态分布了。 从0到1学一个东西，对于大部分人来说，其实难度都差不多，区别只在于有的人学会后善于变通、能举一反三，在此基础之上，再拓展学习其他的相关性内容，就会顺很多。说这个的原因，其实是我在反思，为什么我现在学一些新东西时，感觉很慢且有些吃力，一方面是人到中年、没啥心气和精力；另一方面则是因为我没法将之前的个人能力快速映射到新的知识点上，就需要靠更原始的硬啃、手动剥离拆解知识点，就需要花费更多的时间，没法像以前那一样一听就会，上手就干；再加上兴趣和热情的下降，现在对新的东西，就缺少了探索的欲望了。</p>
+<h3> 注意力分散</h3>
+<p>小时候学过一篇寓言，叫《小猫钓鱼》。小猫一会儿追蜻蜓，一会儿捉蝴蝶，最后鱼一条也没钓着。今年我经常想起这只猫。</p>
+<p>感觉我今年的实际表现就像这只猫，尝试了很多东西，东一榔头西一榔头的，这搞搞、那敲敲，都没什么成效。</p>
+<p>一会想学习点新技术，捣鼓着在项目上引入AI能力，年初时重点突击 SpringAI、AgentScope，把这些引入项目的技术栈上，做了一个AI对话框，结果产品上不怎么重视没推下去，搁置了；Harness大火的时候，又觉得应该好好研究下，开了一个《Hello Harness专栏》，更了四十多篇，囫囵吞枣的了解了一些之后，发现纯是自嗨，又没坚持下去</p>
+<p>技术上追一段时间时候，总会冒出新的念头，“特么的，AI都这么牛了，还是得搞应用”，但是我要做什么呢？又没什么想法</p>
+<p>有一段时间做微信小游戏，发现一个月的审核周期太长了，而且流量是真有点难搞；还是做web网站吧，这个确实成本更低，结合小孩的实际学习场景，捣鼓了几个不成气候的网站（后面的任务盘点会列个失败产品清单）</p>
+<p>反正就是这搞搞，那搞搞，就像前面说的，到处扑腾的小猫，最后什么也没有落到。</p>
+<h3> 创造力下降</h3>
+<p>脑子用得少，真的会变钝。</p>
+<p>今年的工作中，我很少有那种“这个东西是我做出来的”的创作感。方案是 AI 给的，代码是 AI 写的，我只是在中间点了几次头、提了几次修改意见。个人兴趣方面也一样，折腾了一堆东西，却没有一样能拍着胸脯说，这是我今年拿得出手的作品。</p>
+<p>创造力其实很依赖“闲置的思考时间”，很多想法不是在解决问题的那一刻冒出来的，而是在发呆、走路、洗澡的时候慢慢长出来的。</p>
+<p>而 AI 把这段空白填满了。以前卡住的时候会停一停，现在卡住的时候立刻打开对话框。看起来效率高了，其实连走神的机会都没有了。</p>
+<h3> 写作能力退化</h3>
+<p>还有一个变化很明显，我很久没有手写东西了。</p>
+<p>这里的“手写”不是写字，是不借助 AI，自己一个字一个字把想法写清楚。AI 写得太快，快到我已经忘了怎么从头组织一段话。以前写篇技术文章，从列提纲到成文，虽然慢，但思路是自己的；现在让 AI 先出一版，我再改，说实话，对于最终的成品，完全没有归属感，这玩意就不像是我的。</p>
+<p>表达像练肌肉，长时间不用就会萎缩。其实手写内容是一个非常锻炼个人思考、倾诉表达能力的方式，在写的过程中，可以将自己脑海中零散的、不成体系的内容串在一起，当然和人多沟通也能达到相同甚至更好的效果，但是对于我这种研发类的工种，和同事沟通的机会是少于和AI对话的，直接表现是，沟通能力都变弱了。</p>
+<h3> 十多年经验，被稀释得有点快</h3>
+<p>最后这一块，再说的就是标题中的个人经验能力的贬值了，这也是最要命的一点了。</p>
+<p>干了十多年研发、五年多的研发主管，线上排查、技术方案、需求设计、编码实现、团队协作、任务协调安排，这些东西以前是吃饭的本钱、个人能力的最佳体现，是一天天加班和一次次踩坑换来的。</p>
+<p>可今年呢？就我自己而言，越来越多的时候，我都是让AI直接把这些事情一把梭哈。</p>
+<p>以前的前后端、测试的岗位区分，需要订接口、写测试用例，现在呢，原始输入给出，AI给出完整的方案，自动出测试标准，自动做任务清单，一把推进，做完AI自动回归验收，虽然在一些具体问题上，它也会翻车，但这些翻车的代价，也没那么高（当然也是因为我们现在的业务不是ToC，更多的是面向企业内的场景，即便有些问题，只要修复得快，也还ok）。</p>
+<p>AI都这么强了，那我这十多年积累下来的东西，还剩下多少价值？</p>
+<p>至少站在公司的角度看，一个研发的经验正在被快速摊薄，一个研发经理的重要性将远小于更了解业务的产品经理。再往远一点想，我甚至都会悲观的认为，以后可能都不再有专门的研发岗位了。</p>
+<blockquote>
+<p>当然这只是我个人的想法，没有什么真凭实据，看看就好，不用当真</p>
+</blockquote>
+<h2> 03、这一年我干了啥，一份不太体面的清单</h2>
+<p>26年，没什么拿的出手的成绩单，工作上就不说了，基本上就是职业生涯倒计时；说说其他的</p>
+<p>AI确实有点强，有一段时间，在AI的加持下，我甚至有一种错觉，已经没有什么东西能卡住我了。只要把需求描述清楚，不违背客观规律，我就能很快撸出一个原型，满足百分之八十的要求。至于好不好看、能不能直接上线，那是另外一回事。</p>
+<p>年终盘点一下，这一年的尝试方向，虽然没什么成功的</p>
+<h3> 小游戏：没有运营能力的不要冲</h3>
+<p>现在小游戏的开发交付，经个人实测，可以全托AI，完全不懂编码也没有影响。但是审美、运营这块要求就比较高，如果这两个能力不太行（比如我），那就不要尝试了</p>
+<p>今年做了三个小游戏（微信 + GooglePlay平台），全部由Codex完成编码、配图/音乐素材的生成</p>
+<p>微信平台，小游戏对于个人而言，一个是审核周期差不多一个月，另外一个就是游戏名，很难搞到合心意、自然流量大的名字</p>
+<table>
+<thead>
+<tr>
+<th>游戏名</th>
+<th>说明</th>
+<th>截图</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>数字消消合成高手</td>
+<td>一个数字类的各种小游戏合集</td>
+<td><img src="https://cloudflare-imgbed-65s.pages.dev/file/1798623424562_image.png" alt="image.png" loading="lazy"></td>
+</tr>
+<tr>
+<td>方块拼拼大闯关</td>
+<td>一个方块类的各种小游戏合集</td>
+<td><img src="https://cloudflare-imgbed-65s.pages.dev/file/1798623372828_image.png" alt="image.png" loading="lazy"></td>
+</tr>
+<tr>
+<td>词语拼拼消大闯关</td>
+<td>成语类小游戏合集</td>
+<td><img src="https://cloudflare-imgbed-65s.pages.dev/file/1798623457961_image.png" alt="image.png" loading="lazy"></td>
+</tr>
+</tbody>
+</table>
+<h3> 学习类产品：自嗨</h3>
+<p>这个主要是个人诉求，有段时间辅导小孩写字，这个笔画 和 拼音我是真不太会，每次查字典有点慢，所以就做了一个纯离线的APP</p>
+<p>这个app完全由OpenCode开发完成，核心功能就是显示一个汉字的 笔画顺序、拼音、释义（各种查询方式），后来我又加了成语 和 汉字的演变（查看一个字从甲骨文、小篆、隶书、繁体、简体）</p>
+<blockquote>
+<p>推广网：<a href="https://app-show.pages.dev/zh/products/bishun" target="_blank" rel="noopener noreferrer">https://app-show.pages.dev/zh/products/bishun</a></p>
+</blockquote>
+<figure><img src="https://cloudflare-imgbed-65s.pages.dev/file/1798622262243_image.png" alt="image.png" tabindex="0" loading="lazy"><figcaption>image.png</figcaption></figure>
+<p>后来小朋友要学习练字、控笔，然后基于这个场景，做了一个 “纸作星球” 的网站，由 <code>Codex</code> 完成整个网站的建设，最开始的核心业务是：打印模板创建、字帖编辑设计器，当然随着实际的迭代，又塞了一些“手抄报”、“简笔画”、“绘本故事”、“古诗词”等功能</p>
+<blockquote>
+<p>访问地址： <a href="https://paper.ppai.top" target="_blank" rel="noopener noreferrer">https://paper.ppai.top</a></p>
+</blockquote>
+<figure><img src="https://cloudflare-imgbed-65s.pages.dev/file/1798622692031_image.png" alt="image.png" tabindex="0" loading="lazy"><figcaption>image.png</figcaption></figure>
+<p>之前看短剧，看到一个从<code>秦始皇</code>到<code>溥仪</code>中国历代帝皇，然后就冲动了一把，让 <code>Workbuddy</code> 做了一个 <code>帝王纪</code> 的网站，显示中国历朝历代的帝皇、大事件，感觉历史这块还挺有意思的，没想到姓 “刘” 的皇帝是真多</p>
+<blockquote>
+<p>访问地址: <a href="https://liuyueyi.github.io/emperor-timeline/" target="_blank" rel="noopener noreferrer">https://liuyueyi.github.io/emperor-timeline/</a></p>
+</blockquote>
+<figure><img src="https://cloudflare-imgbed-65s.pages.dev/file/1798623049255_image.png" alt="image.png" tabindex="0" loading="lazy"><figcaption>image.png</figcaption></figure>
+<p>同样是基于小朋友的玩具唤起的童年回忆，七巧板拼接各种图形，以前小时候还挺喜欢玩的，所以让 <code>Workbuddy</code> 做了一个 <code>七巧世界</code>，现在每天摸鱼的时候拼一拼，也还行</p>
+<blockquote>
+<p>访问地址：<a href="https://tangram-world.vercel.app/" target="_blank" rel="noopener noreferrer">https://tangram-world.vercel.app/</a></p>
+</blockquote>
+<figure><img src="https://cloudflare-imgbed-65s.pages.dev/file/1798623265236_image.png" alt="image.png" tabindex="0" loading="lazy"><figcaption>image.png</figcaption></figure>
+<p>小孩子喜欢问的《十万个为什么》，基于 <code>MiMo</code> 搭建的一个科普类网站，内容由 <code>Codex</code> 提供</p>
+<blockquote>
+<p>访问地址：<a href="https://fly.ppai.top/" target="_blank" rel="noopener noreferrer">https://fly.ppai.top/</a></p>
+</blockquote>
+<figure><img src="https://cloudflare-imgbed-65s.pages.dev/file/1798624249254_image.png" alt="image.png" tabindex="0" loading="lazy"><figcaption>image.png</figcaption></figure>
+<h3> 其他</h3>
+<p>HelloHarness 是我准备学习 Harness 时开的一个项目，打算从 0 到 1 把内容一点点补齐。本来是准备做视频 + 文章教程的形式，目前断更在第五章，更了四十多篇教程，基本上完成了一个Harness工程的核心链路，断更的原因也比较简单，一些基本的原理搞清楚之后，没有进一步深度挖掘的动力了</p>
+<figure><img src="https://cloudflare-imgbed-65s.pages.dev/file/1798623733877_image.png" alt="image.png" tabindex="0" loading="lazy"><figcaption>image.png</figcaption></figure>
+<p>做了一个《ELI5解释网络基础知识点》的专栏，用简单的方式理解网络基础原理，以前难懂的概念，确实更简单了。做这个纯粹是因为想看看AI做科普的效果如何</p>
+<p>工作上还做了一些 Skill 和 CLI，其中个人感觉价值最大的是一个线上问题定位的CLI/SKILL，可以直接根据反馈的问题关键信息，自动检索线上的业务全链路日志记录，结合工程代码进行分析问题可能性，输出诊断性建议；</p>
+<blockquote>
+<p>上面列了这些清单，内容很分散，产出大多价值不大，这些东西放在以前，让我一个人干，基本上不太可能搞完，不避讳的说，AI虽然将内容产出的成本降到最低，但是如何让这些内容产生价值，这应该是我最需要补课的地方了。</p>
+</blockquote>
+<h2> 04、写在最后</h2>
+<p>写到这里，自我审视，这26年，对个人而言可以说是很上不得台面的一年，这篇文章好像也输出了不少丧的观点，如果只是自怨自艾，这年代总结发出来有什么意义呢？</p>
+<p>下面说一点个人的想法</p>
+<p>工具越来越强，人的某些能力确实会被稀释，这没什么好回避的。与其假装自己还和从前一样，不如承认那些正在失去的东西，然后想清楚哪些东西值得重新捡起</p>
+<p>对公司而言，我的经验价值确实在被稀释。专门写代码的岗位，未来可能真的会消失，或者被压缩成另一种形态。这不是靠自我安慰就能否认的。</p>
+<p>从工作上，我的今后价值还能体现在什么地方呢？</p>
+<ul>
+<li>经验贬值不等于判断决策能力贬值：AI 可以一把梭哈实现，但业务上下游的掌握、需求的描述、责任边界的约束，这些其实也是个人经验的一种体现；同样的在公司内，各业务线差异巨大的情况下，业务能力，可能是今后唯一保值的地方</li>
+<li>能力贬值不等于人的贬值。被稀释的是执行性技能，还没有被稀释的是定义问题、承担责任、做取舍的能力</li>
+<li>快速交付，不自谦的说，单纯的从交付上来说，这么多年的工作经验转换为基于AI的业务交付能力，是会被快速放大的</li>
+</ul>
+<p>在当前主职工作已经倒计时的现在，27 年不准备立什么宏大的计划，也不打算继续追着更新跑。</p>
+<p>给自己订一个目标，重点实现短板补齐： <code>审美</code> + <code>运营</code></p>
+<blockquote>
+<p>最后，再给2026说一声再见，希望在新的一年，可以换一个方向重燃自己</p>
+</blockquote>
+]]></content:encoded>
+      <enclosure url="https://cloudflare-imgbed-65s.pages.dev/file/1798626281134_cv.jpg" type="image/jpeg"/>
+    </item>
+    <item>
+      <title>随笔博文</title>
+      <link>https://liuyueyi.github.io/tutorial/blogs/</link>
+      <guid>https://liuyueyi.github.io/tutorial/blogs/</guid>
+      <source url="https://liuyueyi.github.io/tutorial/rss.xml">随笔博文</source>
+      <description>随笔博文 记录一些个人的随笔、博文信息。 26年总结，个人能力被AI快速稀释和贬值的一年</description>
+      <pubDate>Thu, 31 Dec 2026 08:06:40 GMT</pubDate>
+      <content:encoded><![CDATA[<h2> 随笔博文</h2>
+<p>记录一些个人的随笔、博文信息。</p>
+<ul>
+<li><a href="./01.26%E5%B9%B4%E6%80%BB%E7%BB%93%EF%BC%8C%E4%B8%AA%E4%BA%BA%E8%83%BD%E5%8A%9B%E8%A2%ABAI%E5%BF%AB%E9%80%9F%E7%A8%80%E9%87%8A%E5%92%8C%E8%B4%AC%E5%80%BC%E7%9A%84%E4%B8%80%E5%B9%B4">26年总结，个人能力被AI快速稀释和贬值的一年</a></li>
+</ul>
+]]></content:encoded>
+    </item>
     <item>
       <title>2. 汉字笔顺生成（hanzi-writer）</title>
       <link>https://liuyueyi.github.io/tutorial/git/quick-chinese-transfer/02.%E6%B1%89%E5%AD%97%E7%AC%94%E9%A1%BA%E7%94%9F%E6%88%90.html</link>
@@ -12287,229 +12457,6 @@ Schema，完整记录历史聊天窗口，使用时添加 <code>org.springframew
       <pubDate>Fri, 30 May 2025 08:22:22 GMT</pubDate>
       <content:encoded><![CDATA[<h1> 氛围编程</h1>
 <p>借助AiCoding（如cursor windsurf trae copilot）来实现低门槛的编程</p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>3. Kotlin Lambda表达式</title>
-      <link>https://liuyueyi.github.io/tutorial/codelan/kotlin/03.Kotlin%20Lambda%E8%A1%A8%E8%BE%BE%E5%BC%8F.html</link>
-      <guid>https://liuyueyi.github.io/tutorial/codelan/kotlin/03.Kotlin%20Lambda%E8%A1%A8%E8%BE%BE%E5%BC%8F.html</guid>
-      <source url="https://liuyueyi.github.io/tutorial/rss.xml">3. Kotlin Lambda表达式</source>
-      <description>以下是关于 Kotlin Lambda 表达式的深度解析，包含核心概念、使用方式、工作原理及最佳实践： 一、Lambda 表达式的本质 定义：Lambda 是一个匿名函数，可作为参数传递或赋值给变量。 Kotlin 中的 Lambda 是函数式编程的核心工具，用于简化代码和实现高阶函数。 基本语法： { 参数列表 -&amp;gt; 函数体 } // 示例：加法 Lambda val sum: (Int, Int) -&amp;gt; Int = { a, b -&amp;gt; a + b }</description>
-      <category>Kotlin</category>
-      <pubDate>Thu, 22 May 2025 08:15:07 GMT</pubDate>
-      <content:encoded><![CDATA[<p>以下是关于 Kotlin Lambda 表达式的深度解析，包含核心概念、使用方式、工作原理及最佳实践：</p>
-<h3> <strong>一、Lambda 表达式的本质</strong></h3>
-<p><strong>定义</strong>：Lambda 是一个<strong>匿名函数</strong>，可作为参数传递或赋值给变量。</p>
-<p>Kotlin 中的 Lambda 是<strong>函数式编程</strong>的核心工具，用于简化代码和实现高阶函数。</p>
-<p><strong>基本语法</strong>：</p>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h3> <strong>二、Lambda 的使用方式</strong></h3>
-<h4> <strong>1. 作为函数参数</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h4> <strong>2. 集合操作（最常见场景）</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h4> <strong>3. 作用域函数（let/run/with/apply/also）</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h4> <strong>4. 替代接口实现（SAM 转换）</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h3> <strong>三、Lambda 的关键特性</strong></h3>
-<h4> <strong>1. 自动推断参数类型</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h4> <strong>2. 单个参数的隐式名称 <code>it</code></strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h4> <strong>3. 闭包特性（捕获外部变量）</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h4> <strong>4. 匿名函数（Lambda 的变体）</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h3> <strong>四、Lambda 的工作原理</strong></h3>
-<h4> <strong>1. 编译后的实现</strong></h4>
-<ul>
-<li><strong>非内联 Lambda</strong>：编译为实现 <code>FunctionN</code> 接口的匿名类（如 <code>Function0</code>、<code>Function1</code>）。<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div></li>
-<li><strong>内联 Lambda</strong>：编译时直接替换函数体，避免类创建（见下文）。</li>
-</ul>
-<h4> <strong>2. 闭包的实现</strong></h4>
-<ul>
-<li>捕获的变量被封装在一个对象中，Lambda 持有该对象的引用。<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div></li>
-</ul>
-<h3> <strong>五、内联 Lambda（性能优化）</strong></h3>
-<p><strong>问题</strong>：普通 Lambda 会生成匿名类，带来额外内存开销。<br>
-<strong>解决方案</strong>：使用 <code>inline</code> 关键字消除此类开销。</p>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><p><strong>限制</strong>：</p>
-<ul>
-<li>内联 Lambda 中不能使用非局部返回（除非用 <code>crossinline</code>）。</li>
-<li>大型 Lambda 可能导致代码膨胀。</li>
-</ul>
-<h3> <strong>六、常见陷阱与注意事项</strong></h3>
-<h4> <strong>1. 非局部返回</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h4> <strong>2. 内存泄漏风险</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h4> <strong>3. 过度使用 Lambda 导致可读性下降</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h3> <strong>七、最佳实践推荐</strong></h3>
-<h4> <strong>1. 优先使用 Lambda 简化代码</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h4> <strong>2. 避免长 Lambda，保持简洁</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h4> <strong>3. 利用 Lambda 实现 DSL</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h4> <strong>4. 合理使用内联优化性能</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h3> <strong>八、Lambda 与其他 Kotlin 特性的结合</strong></h3>
-<h4> <strong>1. 与委托属性结合</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h4> <strong>2. 与协程结合</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h4> <strong>3. 与集合操作结合</strong></h4>
-<div class="language-kotlin line-numbers-mode" data-ext="kt"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h3> <strong>九、性能考量</strong></h3>
-<ol>
-<li><strong>普通 Lambda</strong>：每次调用创建新对象，适合低频场景。</li>
-<li><strong>内联 Lambda</strong>：避免对象创建，适合高频场景（如集合操作）。</li>
-<li><strong>静态 Lambda</strong>：使用 <code>@JvmStatic</code> 注解减少实例创建（Kotlin/Java 互操作）。</li>
-</ol>
-<h3> <strong>总结</strong></h3>
-<p>Kotlin Lambda 是函数式编程的核心工具，通过简洁的语法和强大的功能大幅提升代码可读性和生产力。其核心优势在于：</p>
-<ul>
-<li><strong>简化代码</strong>：替代冗长的匿名类和循环结构。</li>
-<li><strong>高阶函数</strong>：支持将函数作为一等公民传递。</li>
-<li><strong>闭包特性</strong>：自然捕获和操作外部变量。</li>
-<li><strong>性能优化</strong>：通过内联消除运行时开销。</li>
-</ul>
-<p>掌握 Lambda 需要理解其语法糖背后的实现原理，避免常见陷阱（如非局部返回、内存泄漏），并结合内联等特性优化性能。在实际项目中，Lambda 特别适合集合操作、异步回调和 DSL 构建等场景。</p>
-]]></content:encoded>
-    </item>
-    <item>
-      <title>1.Spring7.0特性预览</title>
-      <link>https://liuyueyi.github.io/tutorial/spring/basic/%E8%BF%AD%E4%BB%A3/01.Spring7.0%E7%89%B9%E6%80%A7%E9%A2%84%E8%A7%88.html</link>
-      <guid>https://liuyueyi.github.io/tutorial/spring/basic/%E8%BF%AD%E4%BB%A3/01.Spring7.0%E7%89%B9%E6%80%A7%E9%A2%84%E8%A7%88.html</guid>
-      <source url="https://liuyueyi.github.io/tutorial/rss.xml">1.Spring7.0特性预览</source>
-      <description>Spring 官方已经发布了 Spring Boot 4.0 的快照版本，内置 Spring Framework 7.0。 接下来我们快速预览一下Spring7.0又带来了哪些改变 以下所有内容来自官方WiKi: Spring-Framework-7.0-Release-Notes</description>
-      <category>SpringBoot</category>
-      <category>迭代</category>
-      <pubDate>Fri, 30 May 2025 12:55:36 GMT</pubDate>
-      <content:encoded><![CDATA[<p>Spring 官方已经发布了 Spring Boot 4.0 的快照版本，内置 Spring Framework 7.0。</p>
-<p>接下来我们快速预览一下Spring7.0又带来了哪些改变</p>
-<blockquote>
-<p>以下所有内容来自官方WiKi: <a href="https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes" target="_blank" rel="noopener noreferrer">Spring-Framework-7.0-Release-Notes</a></p>
-</blockquote>
-<h2> 1. 最低环境要求</h2>
-<p>JDK的版本要求没有变更， JDK 17-27 均支持</p>
-<ul>
-<li>Jakarta EE 11 (Tomcat 11+)</li>
-<li>Kotlin 2.x</li>
-<li>JSONassert 2.0</li>
-<li>GraalVM 23</li>
-</ul>
-<h2> 2. 移除的API</h2>
-<h3> 2.1 Spring JCL 停用</h3>
-<p><code>Java Commons Logging（JCL）</code> 是 Apache 提供的日志门面（Facade），允许开发者通过统一接口调用不同底层日志框架;</p>
-<h3> 2.2 移除 <code>javax.annotation</code> 和 <code>javax.inject</code>注解</h3>
-<p>这两个包下我们常见的注解有 <code>@Resource</code> ， <code>@PostConstruct</code>, <code>@Inject</code>，这些在SpringBoot2+的生态下，应该是非常常见的使用注解了，如果你在SpringBoot4(Spring7)之后继续使用，那么需要改成 <code>jakarta.annotation</code> 和 <code>jakarta.inject packages</code>下的依赖</p>
-<h3> 2.3 路径映射选项删除</h3>
-<p>自 6.0 版本以来，多个路径映射选项已被标记为删除。 下面这些选项现已被彻底删除。 其中包括：</p>
-<ol>
-<li><code>suffixPatternMatch</code>/<code>registeredSuffixPatternMatch</code> 注解控制方法</li>
-</ol>
-<p>控制是否允许通过 <strong>URL 路径后缀</strong>（如 .json、.xml）匹配控制器方法。</p>
-<ul>
-<li><code>suffixPatternMatch=true</code>：允许通过后缀匹配（例如 /data.json 映射到 @RequestMapping("/data")）。</li>
-<li><code>registeredSuffixPatternMatch=true</code>：仅允许匹配已注册的后缀（需配合 ContentNegotiationManager 配置）。</li>
-</ul>
-<p>一个简单使用场景</p>
-<div class="language-java line-numbers-mode" data-ext="java"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><p><strong>注意</strong>：</p>
-<ul>
-<li>启用后缀匹配可能导致安全风险（如通过 .jsp 访问未授权资源），建议结合白名单使用。</li>
-<li>默认情况下，registeredSuffixPatternMatch 为 false。</li>
-</ul>
-<ol start="2">
-<li><code>trailingSlashMatch</code> （AbstractHandlerMapping 扩展）</li>
-</ol>
-<p><strong>作用</strong>：
-控制是否忽略 URL 末尾的斜杠（/）。</p>
-<ul>
-<li>trailingSlashMatch=true：/path 和 /path/ 视为同一路径。</li>
-<li>trailingSlashMatch=false：严格区分末尾斜杠。</li>
-</ul>
-<div class="language-java line-numbers-mode" data-ext="java"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><p><strong>注意事项</strong>：
-Spring Boot 2.3+ 默认禁用末尾斜杠匹配，需手动启用。</p>
-<ol start="3">
-<li>内容协商配置</li>
-</ol>
-<p><strong>favorPathExtension / ignoreUnknownPathExtensions</strong></p>
-<p><em>作用</em>：</p>
-<ul>
-<li>favorPathExtension=true：优先通过 URL 后缀（如 .json）决定响应内容类型。</li>
-<li>ignoreUnknownPathExtensions=true：忽略未识别的后缀（返回默认内容类型）。</li>
-</ul>
-<p><em>关联策略类</em>：</p>
-<ul>
-<li>PathExtensionContentNegotiationStrategy：基于路径后缀协商。</li>
-<li>ServletPathExtensionContentNegotiationStrategy：基于 Servlet 容器特性协商。</li>
-</ul>
-<p><em>Java Config 示例</em>：</p>
-<div class="language-java line-numbers-mode" data-ext="java"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><p><em>MVC Java Config</em></p>
-<div class="language-text line-numbers-mode" data-ext="text"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><ol start="4">
-<li>路径模式解析配置</li>
-</ol>
-<p><strong><code>matchOptionalTrailingSeparator</code> in <code>PathPatternParser</code></strong></p>
-<p><em>作用</em>：
-控制路径匹配时是否允许可选的尾部斜杠。</p>
-<ul>
-<li>true：/path 和 /path/ 匹配同一控制器方法。</li>
-<li>false：严格区分尾部斜杠。</li>
-</ul>
-<p><em>配置示例</em>（Spring Boot 2.3+）</p>
-<div class="language-properties line-numbers-mode" data-ext="properties"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div></div></div><p>需配合 PathPatternParser 使用（默认策略为 AntPathMatcher）</p>
-<h2> 3.弃用</h2>
-<ol>
-<li>Spring MVC 的 <code>&lt;mvc:*&gt;</code> XML 配置命名空间现已弃用，推荐改用 Java 配置方式。目前暂无完全移除 XML 配置的计划，但后续更新将不再适配 Java 配置模型。其他命名空间（如 <code>&lt;bean&gt;</code>）未弃用。</li>
-<li>Kotlin 团队计划在未来的 Kotlin 2.x 版本中移除对 JSR 223 的支持，因此 Spring 中针对 Kotlin 脚本的模板功能已被标记为弃用。</li>
-<li>Spring TestContext Framework 对 JUnit 4 的支持已弃用，推荐使用 JUnit Jupiter 的 SpringExtension。<br>
-弃用的类包括：
-<ul>
-<li>SpringRunner</li>
-<li>SpringClassRule</li>
-<li>SpringMethodRule</li>
-<li>AbstractJUnit4SpringContextTests</li>
-<li>AbstractTransactionalJUnit4SpringContextTests及相关支持类。</li>
-</ul>
-</li>
-<li>Jackson 2.x 的支持已弃用，推荐迁移到 Jackson 3.x</li>
-</ol>
-<h2> 4. Null安全</h2>
-<p>新版本采用 JSpecify 注解来声明 API 的空值安全性，使用 @Nullable 表示可为 Null，使用 @NonNull 表示不能为空，并且会通过 Idea 配合提示警告或错误信息，例如以下代码：</p>
-<div class="language-java line-numbers-mode" data-ext="java"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h2> 5. HTTP代理</h2>
-<p>新版本提供了 @ImportHttpServices 注解，让你为 HTTP 接口创建代理更加容易，示例代码如下（它允许您轻松声明、检测和配置整个 HTTP 服务组）：</p>
-<div class="language-java line-numbers-mode" data-ext="java"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h2> 6. Bean注入</h2>
-<p>Bean 注册器实现使用 BeanRegistry 和 Environment API，以简洁灵活的方式通过编程方式注册 Bean。例如，它允许通过 if 表达式、for 循环等进行自定义注册。</p>
-<p>在之前，我们使用Configuration来注册bean，如</p>
-<div class="language-java line-numbers-mode" data-ext="java"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><p>现在则可以通过实现<code>BeanRegistrar</code>来实现更灵活的bean注册</p>
-<div class="language-java line-numbers-mode" data-ext="java"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h2> 7. 接口版本控制</h2>
-<p>新版本引入了优雅的 API 版本控制支持，允许开发者通过 @RequestMapping 注解中的 version 参数来实现版本控制，如下代码所示</p>
-<blockquote>
-<p><a href="https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes" target="_blank" rel="noopener noreferrer">https://github.com/spring-projects/spring-framework/wiki/Spring-Framework-7.0-Release-Notes</a></p>
-</blockquote>
-<div class="language-java line-numbers-mode" data-ext="java"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><ol>
-<li>匹配任何版本</li>
-<li>匹配 version 1.1</li>
-<li>匹配 1.2 and above</li>
-<li>匹配 1.5</li>
-</ol>
-<p>然后通过请求参数来控制不同的版本，v1/v2的请求分别为</p>
-<ul>
-<li><a href="http://localhost:8080/account/1?version=1" target="_blank" rel="noopener noreferrer">http://localhost:8080/account/1?version=1</a>  getAccount()</li>
-<li><a href="http://localhost:8080/account/1?version=1.1" target="_blank" rel="noopener noreferrer">http://localhost:8080/account/1?version=1.1</a>   对应 getAccount1_1()</li>
-<li><a href="http://localhost:8080/account/1?version=1.3" target="_blank" rel="noopener noreferrer">http://localhost:8080/account/1?version=1.3</a>   对应 getAccount1_2()， 因为没有直接的1.3版本，因此找最近的一个满足的</li>
-<li><a href="http://localhost:8080/account/1?version=1.5" target="_blank" rel="noopener noreferrer">http://localhost:8080/account/1?version=1.5</a>   对应 getAccount1_5()</li>
-<li><a href="http://localhost:8080/account/1?version=1.6" target="_blank" rel="noopener noreferrer">http://localhost:8080/account/1?version=1.6</a>   正常1、3都可以匹配，但是因为有了4对应的1.5版本，但是没有1.6版本，则1、3都无法正确响应，返回400错误
-<ul>
-<li>这种场景表示当前请求的版本比我们服务提供的最大版本还高，不响应</li>
-</ul>
-</li>
-</ul>
-<h2> 8.其他优化</h2>
-<ol>
-<li>SPEL 表达式升级：SPEL 表达式中支持空安全和 Elvis 运算符，例如以下代码：</li>
-</ol>
-<div class="language-java line-numbers-mode" data-ext="java"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div></div></div><p>它表示，将注入系统属性 pop3.port 的值，如果未定义该属性值，注入 25 这个值。</p>
-<ol start="2">
-<li>
-<p>GraalVM 原生应用支持：借助 Spring AOT 技术，将应用编译成原生镜像，极大地缩短了启动时间。</p>
-</li>
-<li>
-<p>支持 Jackson 3.x：放弃对 Jackson 2.x 的支持，升级为 Jackson 3.x。</p>
-</li>
-<li>
-<p>Servlet 和 WebSocket 版本升级：使用 Servlet 6.1 和 WebSocket 2.2 作为 Web 应用程序的底层实现，这意味着应用程序应该部署在最新的 Servlet 容器上，比如 Tomcat 11+ 和 Jetty 12.1+。</p>
-</li>
-<li>
-<p>HttpHeaders 优化：HttpHeaders 操作如下：</p>
-</li>
-</ol>
-<div class="language-java line-numbers-mode" data-ext="java"><div class="line-numbers" aria-hidden="true"><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div><div class="line-number"></div></div></div><h2> 9.小结</h2>
-<p>SpringBoot3+都还没尝上鲜，这下4.0就来了，还在用java8的小伙伴，你们还学得动吗😭</p>
 ]]></content:encoded>
     </item>
   </channel>
