@@ -62,6 +62,12 @@ export const zhNavbar = navbar([
     ],
   },
   {
+    text: "随笔",
+    icon: "note",
+    prefix: "/blogs/",
+    children: [""],
+  },
+  {
     text: "Spring",
     icon: "leaf",
     prefix: "/spring/",

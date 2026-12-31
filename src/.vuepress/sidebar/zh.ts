@@ -127,6 +127,7 @@ export const zhSidebar = sidebar({
       ],
     },
   ],
+  "/blogs/": "structure",
 
   "/db/": [
     "",
